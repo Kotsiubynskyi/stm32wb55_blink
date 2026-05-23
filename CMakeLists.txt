@@ -37,7 +37,7 @@ target_compile_options(${PROJECT_NAME} PRIVATE
   -mfloat-abi=hard
   -mfpu=fpv4-sp-d16
   -g
-  -O1
+  # -O1
   -ffunction-sections # Place functions in separate sections
   -fdata-sections # Place data in separate sections
   -fno-exceptions # Disable exceptions for bare-metal code
